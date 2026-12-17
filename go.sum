@@ -22,8 +22,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16 h1:x0qO3JZt
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16/go.mod h1:8lRrVGhop7/iHvI4dXzEbar88aruEv1dMSdzoC+noQ0=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.16 h1:GKg9uZFENcaQvQIr+1+qqTi/4+e6J/IQRXVYlEZpNJI=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.16/go.mod h1:cDIIFdJj5KFfQ4Mhq+GRxFKmCdF7+3ryQ0GdIhbh+IY=
-github.com/aws/aws-sdk-go-v2/service/s3 v1.118.0 h1:24KZjbxYl7DtDdeiltIMIM5zUMmR8w3L6aPcUqIVd0E=
-github.com/aws/aws-sdk-go-v2/service/s3 v1.118.0/go.mod h1:qoe00IK5vVqQ3IwUN/99OS93RSzSRsD2WfT5jU7Q47I=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1 h1:R0Xnivzu7mXHaadWNKV356uX3dEjmIVrMMGDtSKifu0=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1/go.mod h1:qoe00IK5vVqQ3IwUN/99OS93RSzSRsD2WfT5jU7Q47I=
 github.com/aws/aws-sdk-go-v2/service/signin v1.14.3 h1:iWgA/aDj99JAb3VO5PWw9iF5weoTQm7wxLEMT0Ex/MY=
 github.com/aws/aws-sdk-go-v2/service/signin v1.14.3/go.mod h1:7YfGlRtvWLx6EfPOM89plg0AcIyuFqOHhfK2iMCOI34=
 github.com/aws/aws-sdk-go-v2/service/sso v1.39.8 h1:0fKFg9h8VR5qEHNgDn7CRMvYSsZHl0sBsMyeWsF6YXc=

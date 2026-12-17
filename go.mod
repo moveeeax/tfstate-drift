@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.26
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.0
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/spf13/cobra v1.10.2
 )
